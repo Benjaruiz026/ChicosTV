@@ -1,20 +1,20 @@
-#EXTINF:-1 group-title="Entretenimiento y Variedades",TV+ CL
+#EXTINF:-1 group-title="Entretenimiento y Variedades",TV+
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Entretenimiento y Variedades",TVN3 CL
+#EXTINF:-1 group-title="Entretenimiento y Variedades",TVN3
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Noticias",Canal 24 Horas CL
+#EXTINF:-1 group-title="Noticias",Canal 24 Horas
 https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Entretenimiento y Variedades",Mega CL
+#EXTINF:-1 group-title="Entretenimiento y Variedades",Mega
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Documentales y Cultura",Mega 2 CL
+#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Documentales y Cultura",Mega 2
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="Películas y Series",Mega Ficción
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento y Variedades",CHV CL
+#EXTINF:-1 group-title="Entretenimiento y Variedades",CHV
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Entretenimiento y Variedades",Canal 13 CL
+#EXTINF:-1 group-title="Entretenimiento y Variedades",Canal 13
 https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 group-title="Noticias",T13 CL
+#EXTINF:-1 group-title="Noticias",T13
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="Documentales y Cultura",13 Cultura
 https://redirector.dps.live/hls/13cultura/playlist.m3u8?PlaylistM3UCL
